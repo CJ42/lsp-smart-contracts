@@ -59,6 +59,21 @@
     "slug": "arbitrum-one"
   },
   {
+    "chainId": 5042,
+    "name": "Arc",
+    "rpcUrl": "https://rpc.mainnet.arc.io",
+    "iconUri": "none",
+    "currencySymbol": "USDC",
+    "explorers": [
+      {
+        "url": "https://explorer.arc.io",
+        "category": "blockscout"
+      }
+    ],
+    "bridges": [],
+    "slug": "arc"
+  },
+  {
     "chainId": 592,
     "name": "Astar EVM",
     "rpcUrl": "https://evm.astar.network",
@@ -833,6 +848,27 @@
       "https://ipfs.bridge.pulsechain.com/"
     ],
     "slug": "pulsechain"
+  },
+  {
+    "chainId": 4663,
+    "name": "Robinhood Chain",
+    "rpcUrl": "https://rpc.mainnet.chain.robinhood.com",
+    "iconUri": "none",
+    "currencySymbol": "RobinhoodChainETH",
+    "explorers": [
+      {
+        "url": "https://robinhoodchain.blockscout.com",
+        "category": "blockscout"
+      },
+      {
+        "url": "https://robinscan.io",
+        "category": "other"
+      }
+    ],
+    "bridges": [
+      "https://portal.arbitrum.io/bridge?destinationChain=robinhood-chain&sourceChain=ethereum"
+    ],
+    "slug": "robinhood-chain"
   },
   {
     "chainId": 2020,
