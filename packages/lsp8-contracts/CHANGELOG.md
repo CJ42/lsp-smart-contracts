@@ -1,5 +1,52 @@
 # Changelog
 
+## [0.20.0](https://github.com/CJ42/lsp-smart-contracts/compare/lsp8-contracts-v0.19.1...lsp8-contracts-v0.20.0) (2026-12-09)
+
+
+### ⚠ BREAKING CHANGES
+
+* rename `transferLockEnabled()` by `tnonTransferabilityEnabled()`
+* compile LSP8 package with solc 0.8.28, EVM version `prague` and 25,000 optimizer runs
+* use `require` with custom `error` in LSP8 preset and extensions + increase minimum pragma version
+* use `require` with custom `error` in LSP8
+
+### Features
+
+* add `Burnable` to LSP7/8 Mintable preset ([d7ffb24](https://github.com/CJ42/lsp-smart-contracts/commit/d7ffb24d2659c561cad837a3af02fdcdff10cc2d))
+* add `TokenRevoked` event when calling `revoke(...)` ([f4b0f49](https://github.com/CJ42/lsp-smart-contracts/commit/f4b0f49c39ed048d7026586bc98b7bdfd130f593))
+* add LSP33 Music NFT extensions for LSP7 and LSP8 ([b0f3f1c](https://github.com/CJ42/lsp-smart-contracts/commit/b0f3f1c73cada7c610ed1ba65a5df9a7ea67849b))
+* create extension contracts for LSP8 ([a8d0b0d](https://github.com/CJ42/lsp-smart-contracts/commit/a8d0b0d2734181a99a4d33c8938bfa5701904dab))
+* create LSP8 token extensions ([a57ba8e](https://github.com/CJ42/lsp-smart-contracts/commit/a57ba8e97d8281422625e1db834a0c35210d8189))
+* create new `LSP8Revokable` token extension ([c1a82d8](https://github.com/CJ42/lsp-smart-contracts/commit/c1a82d8a1868fae3bf3599d62ece88007f1bf1e0))
+* protect address(0) and dead address in allowlist for burning ([060d520](https://github.com/CJ42/lsp-smart-contracts/commit/060d520275c04ea75d1d2c296a2130078cc14b3d))
+* setDataForTokenId access control by tokenOwnerOf instead of onlyOwner ([5daecf8](https://github.com/CJ42/lsp-smart-contracts/commit/5daecf88f8dd62306a1a9c286419be13e0303960))
+
+
+### Bug Fixes
+
+* `package-lock.json` to re-trigger release of LSP7/8 packages ([6c4747c](https://github.com/CJ42/lsp-smart-contracts/commit/6c4747cbec5e116a90fd2ac11ac381859c86f2b7))
+* add homepage and bugs links to package metadata ([#1158](https://github.com/CJ42/lsp-smart-contracts/issues/1158)) ([e6636e4](https://github.com/CJ42/lsp-smart-contracts/commit/e6636e42b688e01dbf274afb003da6c5e77463ff))
+* add repository field to all child package.json files ([6d1265e](https://github.com/CJ42/lsp-smart-contracts/commit/6d1265e772eae52aa321fa06e9e0a6863e6ea91d))
+* bump intra-workspace @lukso/* deps to current versions ([89e8341](https://github.com/CJ42/lsp-smart-contracts/commit/89e83416a077d24cc76b55ade11ecc0d98bd76b4))
+* **LSP33:** correct music marker key and add derivation regressions ([2153cdd](https://github.com/CJ42/lsp-smart-contracts/commit/2153cdd322952d872421b671c752b21031d127da))
+* **lsp8:** silence solhint not-rely-on-time in isTransferable ([581636f](https://github.com/CJ42/lsp-smart-contracts/commit/581636f9d5718f6d665ab0aeb9a00ce8d25c6507))
+* prevent makeTransferable from executing when token is already transferable ([9a3c20d](https://github.com/CJ42/lsp-smart-contracts/commit/9a3c20d751b999a288429a6bf4708d7f1608bba5))
+* repair broken imports in release scripts ([4b4c931](https://github.com/CJ42/lsp-smart-contracts/commit/4b4c931dda5eb0d1b2b8d286c916484abdeade2e))
+* resolve security audit issues in LSP33 Music NFT extensions ([368c9d1](https://github.com/CJ42/lsp-smart-contracts/commit/368c9d1f7670374afa3559f6706d80085e641f5e))
+* security improvements ([8efd690](https://github.com/CJ42/lsp-smart-contracts/commit/8efd690dc7cb792d6c62c2cda0aef417c77c526d))
+
+
+### Code Refactoring
+
+* rename `transferLockEnabled()` by `tnonTransferabilityEnabled()` ([3b851ef](https://github.com/CJ42/lsp-smart-contracts/commit/3b851eff19f36d9044255a4665b8e992017680b2))
+* use `require` with custom `error` in LSP8 ([9076821](https://github.com/CJ42/lsp-smart-contracts/commit/907682151a43cec5c8e226b80738b58d66ee2393))
+* use `require` with custom `error` in LSP8 preset and extensions + increase minimum pragma version ([49a9973](https://github.com/CJ42/lsp-smart-contracts/commit/49a9973f7fd33e42d1d05cbfeee0d0fb93107137))
+
+
+### Build System
+
+* compile LSP8 package with solc 0.8.28, EVM version `prague` and 25,000 optimizer runs ([c9d2316](https://github.com/CJ42/lsp-smart-contracts/commit/c9d2316ba23464bf9e812ba2b6022661d39b61bd))
+
 ## [0.19.1](https://github.com/lukso-network/lsp-smart-contracts/compare/lsp8-contracts-v0.19.0...lsp8-contracts-v0.19.1) (2026-12-05)
 
 

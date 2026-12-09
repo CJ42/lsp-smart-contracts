@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.16.3](https://github.com/CJ42/lsp-smart-contracts/compare/lsp16-contracts-v0.16.2...lsp16-contracts-v0.16.3) (2026-12-09)
+
+
+### Bug Fixes
+
+* add repository field to all child package.json files ([6d1265e](https://github.com/CJ42/lsp-smart-contracts/commit/6d1265e772eae52aa321fa06e9e0a6863e6ea91d))
+* repair broken imports in release scripts ([4b4c931](https://github.com/CJ42/lsp-smart-contracts/commit/4b4c931dda5eb0d1b2b8d286c916484abdeade2e))
+
 ## [0.16.2](https://github.com/lukso-network/lsp-smart-contracts/compare/lsp16-contracts-v0.16.1...lsp16-contracts-v0.16.2) (2026-05-25)
 
 

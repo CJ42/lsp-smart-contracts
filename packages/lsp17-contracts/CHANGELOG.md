@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.17.6](https://github.com/CJ42/lsp-smart-contracts/compare/lsp17-contracts-v0.17.5...lsp17-contracts-v0.17.6) (2026-12-09)
+
+
+### Bug Fixes
+
+* add homepage and bugs links to package metadata ([#1158](https://github.com/CJ42/lsp-smart-contracts/issues/1158)) ([e6636e4](https://github.com/CJ42/lsp-smart-contracts/commit/e6636e42b688e01dbf274afb003da6c5e77463ff))
+* add repository field to all child package.json files ([6d1265e](https://github.com/CJ42/lsp-smart-contracts/commit/6d1265e772eae52aa321fa06e9e0a6863e6ea91d))
+* bump intra-workspace @lukso/* deps to current versions ([89e8341](https://github.com/CJ42/lsp-smart-contracts/commit/89e83416a077d24cc76b55ade11ecc0d98bd76b4))
+* remove unecessary solhint inlint comment ([bbd3de1](https://github.com/CJ42/lsp-smart-contracts/commit/bbd3de183eb31b2428f742b171272ad1ee2e3553))
+* repair broken imports in release scripts ([4b4c931](https://github.com/CJ42/lsp-smart-contracts/commit/4b4c931dda5eb0d1b2b8d286c916484abdeade2e))
+
 ## [0.17.5](https://github.com/lukso-network/lsp-smart-contracts/compare/lsp17-contracts-v0.17.4...lsp17-contracts-v0.17.5) (2026-12-05)
 
 
