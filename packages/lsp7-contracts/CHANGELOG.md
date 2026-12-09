@@ -1,5 +1,63 @@
 # Changelog
 
+## [0.20.0](https://github.com/CJ42/lsp-smart-contracts/compare/lsp7-contracts-v0.19.1...lsp7-contracts-v0.20.0) (2026-12-09)
+
+
+### ⚠ BREAKING CHANGES
+
+* rename `transferLockEnabled()` by `tnonTransferabilityEnabled()`
+* compile LSP8 package with solc 0.8.28, EVM version `prague` and 25,000 optimizer runs
+* change `if ... revert` with `require` + custom `error` in LSP7
+* use `require` with custom `error` in LSP7 Votes + increase minimum pragma compiler version
+
+### Features
+
+* **AccessControlExtended:** transfer all roles on ownership change + add getRoleMembers ([ece8576](https://github.com/CJ42/lsp-smart-contracts/commit/ece8576361c73554538d98e7a9045dc751162dc7))
+* add `Burnable` to LSP7/8 Mintable preset ([d7ffb24](https://github.com/CJ42/lsp-smart-contracts/commit/d7ffb24d2659c561cad837a3af02fdcdff10cc2d))
+* add `TokenRevoked` event when calling `revoke(...)` ([f4b0f49](https://github.com/CJ42/lsp-smart-contracts/commit/f4b0f49c39ed048d7026586bc98b7bdfd130f593))
+* add LSP33 Music NFT extensions for LSP7 and LSP8 ([b0f3f1c](https://github.com/CJ42/lsp-smart-contracts/commit/b0f3f1c73cada7c610ed1ba65a5df9a7ea67849b))
+* add REVOKER_ROLE constant to LSP7 role constants ([811391a](https://github.com/CJ42/lsp-smart-contracts/commit/811391a36e49083ec98d92710d5223cc3dae50ae))
+* create `AccessControlExtended` contracts ([06d5e57](https://github.com/CJ42/lsp-smart-contracts/commit/06d5e57cf19e3a43e0c79dd28b7be295afc82361))
+* create proxy version of CustomizableToken ([eded50a](https://github.com/CJ42/lsp-smart-contracts/commit/eded50aeac5444b50a8840fc1a67ac3c71f96bd6))
+* **lsp7:** add role constants in TypeScript and convert Solidity role constants to hex literals ([c832d9d](https://github.com/CJ42/lsp-smart-contracts/commit/c832d9d5769a750246cd7d590ed1bd413d867a91))
+* protect address(0) and dead address in allowlist for burning ([060d520](https://github.com/CJ42/lsp-smart-contracts/commit/060d520275c04ea75d1d2c296a2130078cc14b3d))
+* **wip:** add `LSP7Revokable` token extension ([af2ab8f](https://github.com/CJ42/lsp-smart-contracts/commit/af2ab8f599cae7d8c72a6fea7ebd03ed52c38017))
+
+
+### Bug Fixes
+
+* `package-lock.json` to re-trigger release of LSP7/8 packages ([6c4747c](https://github.com/CJ42/lsp-smart-contracts/commit/6c4747cbec5e116a90fd2ac11ac381859c86f2b7))
+* add calls to `super._beforeTokenTransfer(...)` for inheritance internal call in parent contracts ([448a0ce](https://github.com/CJ42/lsp-smart-contracts/commit/448a0ce1ebcd943eabd001ebbf7b4b1d4a8b9a81))
+* add homepage and bugs links to package metadata ([#1158](https://github.com/CJ42/lsp-smart-contracts/issues/1158)) ([e6636e4](https://github.com/CJ42/lsp-smart-contracts/commit/e6636e42b688e01dbf274afb003da6c5e77463ff))
+* add repository field to all child package.json files ([6d1265e](https://github.com/CJ42/lsp-smart-contracts/commit/6d1265e772eae52aa321fa06e9e0a6863e6ea91d))
+* avoid stack-too-deep in ownership transfer ([5fbc968](https://github.com/CJ42/lsp-smart-contracts/commit/5fbc968879e8ea1184390783042aefdb7b208f37))
+* bump intra-workspace @lukso/* deps to current versions ([89e8341](https://github.com/CJ42/lsp-smart-contracts/commit/89e83416a077d24cc76b55ade11ecc0d98bd76b4))
+* **LSP33:** correct music marker key and add derivation regressions ([2153cdd](https://github.com/CJ42/lsp-smart-contracts/commit/2153cdd322952d872421b671c752b21031d127da))
+* **lsp7:** document intentional timestamp use in transfer windows ([03189d1](https://github.com/CJ42/lsp-smart-contracts/commit/03189d12782c19b8b8a108bf87b88ec61b71463c))
+* **lsp7:** store LSP34OwnershipSource as packed (address,bytes32) ([732a15a](https://github.com/CJ42/lsp-smart-contracts/commit/732a15ab6090ba56369d1552494f84df116e4165))
+* prevent makeTransferable from executing when token is already transferable ([9a3c20d](https://github.com/CJ42/lsp-smart-contracts/commit/9a3c20d751b999a288429a6bf4708d7f1608bba5))
+* repair broken imports in release scripts ([4b4c931](https://github.com/CJ42/lsp-smart-contracts/commit/4b4c931dda5eb0d1b2b8d286c916484abdeade2e))
+* resolve security audit issues in LSP33 Music NFT extensions ([368c9d1](https://github.com/CJ42/lsp-smart-contracts/commit/368c9d1f7670374afa3559f6706d80085e641f5e))
+* security improvements ([8efd690](https://github.com/CJ42/lsp-smart-contracts/commit/8efd690dc7cb792d6c62c2cda0aef417c77c526d))
+
+
+### Performance Improvements
+
+* use `calldata` for `external initialize(...)` functions for new LSP7 token extension ([73fae6d](https://github.com/CJ42/lsp-smart-contracts/commit/73fae6d4813e793727a63a8dc2c9e934b3bff35c))
+* use `require` with custom `error` in new LSP7 extensions ([3ca92c4](https://github.com/CJ42/lsp-smart-contracts/commit/3ca92c46612fca0e999914f3e608389329f5f6a4))
+
+
+### Code Refactoring
+
+* change `if ... revert` with `require` + custom `error` in LSP7 ([53ad54f](https://github.com/CJ42/lsp-smart-contracts/commit/53ad54fdf736e2a449948efa39c9f05cc7024b58))
+* rename `transferLockEnabled()` by `tnonTransferabilityEnabled()` ([3b851ef](https://github.com/CJ42/lsp-smart-contracts/commit/3b851eff19f36d9044255a4665b8e992017680b2))
+* use `require` with custom `error` in LSP7 Votes + increase minimum pragma compiler version ([4d3f7d4](https://github.com/CJ42/lsp-smart-contracts/commit/4d3f7d4e2c23de11b76f1aacb59ccf4c5f1683c9))
+
+
+### Build System
+
+* compile LSP8 package with solc 0.8.28, EVM version `prague` and 25,000 optimizer runs ([c9d2316](https://github.com/CJ42/lsp-smart-contracts/commit/c9d2316ba23464bf9e812ba2b6022661d39b61bd))
+
 ## [0.19.1](https://github.com/lukso-network/lsp-smart-contracts/compare/lsp7-contracts-v0.19.0...lsp7-contracts-v0.19.1) (2026-12-05)
 
 

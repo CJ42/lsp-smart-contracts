@@ -2,6 +2,39 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.19.0](https://github.com/CJ42/lsp-smart-contracts/compare/lsp-smart-contracts-v0.18.1...lsp-smart-contracts-v0.19.0) (2026-12-09)
+
+
+### ⚠ BREAKING CHANGES
+
+* upgrade pragma version for LSP8 contracts in `@lukso/lsp-smart-contracts` package
+* change `if ... revert` with `require` + custom `error` in LSP7
+
+### Features
+
+* create proxy version of CustomizableToken ([eded50a](https://github.com/CJ42/lsp-smart-contracts/commit/eded50aeac5444b50a8840fc1a67ac3c71f96bd6))
+* **lsp23:** add LSP23LinkedContractsFactoryV2 with init calldata in the proxy salt ([7f34506](https://github.com/CJ42/lsp-smart-contracts/commit/7f34506b84dbbb94ac51e38d99092bb93fd42a18))
+
+
+### Bug Fixes
+
+* `package-lock.json` to re-trigger release of LSP7/8 packages ([6c4747c](https://github.com/CJ42/lsp-smart-contracts/commit/6c4747cbec5e116a90fd2ac11ac381859c86f2b7))
+* add homepage and bugs links to package metadata ([#1158](https://github.com/CJ42/lsp-smart-contracts/issues/1158)) ([e6636e4](https://github.com/CJ42/lsp-smart-contracts/commit/e6636e42b688e01dbf274afb003da6c5e77463ff))
+* add repository field to all child package.json files ([6d1265e](https://github.com/CJ42/lsp-smart-contracts/commit/6d1265e772eae52aa321fa06e9e0a6863e6ea91d))
+* bump intra-workspace @lukso/* deps to current versions ([89e8341](https://github.com/CJ42/lsp-smart-contracts/commit/89e83416a077d24cc76b55ade11ecc0d98bd76b4))
+* repair broken imports in release scripts ([4b4c931](https://github.com/CJ42/lsp-smart-contracts/commit/4b4c931dda5eb0d1b2b8d286c916484abdeade2e))
+
+
+### Reverts
+
+* remove LSP1 changes from PR 1067 ([e2b8b43](https://github.com/CJ42/lsp-smart-contracts/commit/e2b8b4341720162aba31b7ae380820081f5050f9))
+
+
+### Code Refactoring
+
+* change `if ... revert` with `require` + custom `error` in LSP7 ([53ad54f](https://github.com/CJ42/lsp-smart-contracts/commit/53ad54fdf736e2a449948efa39c9f05cc7024b58))
+* upgrade pragma version for LSP8 contracts in `@lukso/lsp-smart-contracts` package ([87a0174](https://github.com/CJ42/lsp-smart-contracts/commit/87a01744f6ed7726aefaff041aaf308bd1bd721e))
+
 ## [0.18.1](https://github.com/lukso-network/lsp-smart-contracts/compare/lsp-smart-contracts-v0.18.0...lsp-smart-contracts-v0.18.1) (2026-12-05)
 
 
